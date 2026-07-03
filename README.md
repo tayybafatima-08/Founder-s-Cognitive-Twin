@@ -4,7 +4,7 @@
 **Team Members:** Tayyba Fatima, Mahida Nayyar, Khadija Ashfaq
 
 ## 🔗 Live Demo Link
-**[🚀 https://ai.studio/apps/95b5abbd-bdde-46fa-b1ea-86dc41a569a3]**  
+https://ais-pre-6fqcpuuaa24fhhxctyp4os-347620881932.asia-east1.run.app/
 
 ## 1. Project Overview
 Founder's Cognitive Twin is an AI-powered strategic analyzer designed to reduce the cognitive load of startup founders. By processing raw signals from Slack, transcripts, and founder notes, it detects hidden structural risks, misalignment between investor promises and engineering reality, and identifies context gaps before they become bottlenecks.
